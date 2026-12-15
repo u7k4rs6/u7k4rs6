@@ -1,9 +1,9 @@
 <div align="center">
-<img src="card.svg" alt="Utkarsh Bahuguna, AI systems and adversarial testing" width="100%"/>
+<img src="notebook.svg" alt="Utkarsh Bahuguna, AI systems and adversarial testing" width="100%"/>
 </div>
 
 <p align="center">
-CS at <b>BITS Pilani</b>. I work on AI infrastructure and spend most of my time trying to break it.<br/>
+CS at <b>BITS Pilani</b>. I work on AI infrastructure and compilers, mostly on bugs that return a wrong answer instead of an error.<br/>
 <b>134 PRs merged upstream</b>, 72 of them AI work, across 16 organisations including Microsoft, PyTorch, NVIDIA, Hugging Face, CNCF, Rust, Apache and RISC-V.
 </p>
 
