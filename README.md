@@ -4,7 +4,7 @@
 
 <p align="center">
 CS at <b>BITS Pilani</b>. I work on AI infrastructure and spend most of my time trying to break it.<br/>
-<b>134 PRs merged upstream</b>, 72 of them AI work, across 17 organisations including Microsoft, PyTorch, NVIDIA, Hugging Face, CNCF, Rust, Apache and RISC-V.
+<b>134 PRs merged upstream</b>, 72 of them AI work, across 16 organisations including Microsoft, PyTorch, NVIDIA, Hugging Face, CNCF, Rust, Apache and RISC-V.
 </p>
 
 ---
@@ -21,7 +21,7 @@ CS at <b>BITS Pilani</b>. I work on AI infrastructure and spend most of my time 
 | :-- | :-- |
 | **[microsoft/PyRIT](https://github.com/microsoft/PyRIT/pulls?q=is%3Amerged+author%3Au7k4rs6)** | **51** · the CodeAttack converter, plus fixes to TAP/PAIR, scale scorers and dataset loaders |
 | **[gccrs](https://github.com/Rust-GCC/gccrs/pulls?q=is%3Amerged+author%3Au7k4rs6)** · GCC Rust frontend | **37** · match arm guards, saturating float casts, an exponential trait-probe fix that unblocked libcore type checking, 27 patches now in GCC master |
-| **[PyTorch](https://github.com/pytorch/torchtitan/pulls?q=is%3Amerged+author%3Au7k4rs6)** · executorch, torchtitan | **10** · Inspector crashes on non-finite output, wandb tag splitting, scheduler range checks |
+| **[PyTorch](https://github.com/pytorch/torchtitan/pulls?q=is%3Amerged+author%3Au7k4rs6)** · executorch, torchtitan, [tritonbench](https://github.com/meta-pytorch/tritonbench/pulls?q=is%3Amerged+author%3Au7k4rs6) | **12** · Inspector crashes on non-finite output, wandb tag splitting, scheduler range checks, benchmark runs failing unless started one exact way |
 | **[RISC-V](https://github.com/riscv-software-src/riscv-tests/pulls?q=is%3Amerged+author%3Au7k4rs6)** · riscv-tests, Spike | **7** · tests for Zfa, Zcb and the Zkn crypto instructions, Spike disassembler fixes |
 | **[rust-lang/libc](https://github.com/rust-lang/libc/pull/5816)** | **1** · a wrong struct size that hid signal flags from NuttX |
 | **[Apache NuttX](https://github.com/apache/nuttx-apps/pull/4300)** | **2** · a Rust libc ABI test that found 41 mismatches on master, and the simulator config that runs it |
@@ -29,7 +29,6 @@ CS at <b>BITS Pilani</b>. I work on AI infrastructure and spend most of my time 
 | **[jaeger-ui](https://github.com/jaegertracing/jaeger-ui/pulls?q=is%3Amerged+author%3Au7k4rs6)** · CNCF | **4** · GenAI span classification, media rendering, RFC wire-format corrections |
 | **[pwndbg](https://github.com/pwndbg/pwndbg/pulls?q=is%3Amerged+author%3Au7k4rs6)** · GDB exploit-dev frontend | **5** · a pointer-scan crash, its help text, negative-value searches |
 | **[OpenEnv](https://github.com/openenv/OpenEnv/pulls?q=is%3Amerged+author%3Au7k4rs6)** · was Hugging Face | **2** · SSRF-safe URL parsing, Space subdomain resolution |
-| **[meta-pytorch/tritonbench](https://github.com/meta-pytorch/tritonbench/pulls?q=is%3Amerged+author%3Au7k4rs6)** | **2** · child runs failing unless started one exact way, A/B metrics crash |
 | **[NVIDIA/garak](https://github.com/NVIDIA/garak/pull/1842)** | **1** · fixed Bedrock scans that failed for every Claude 4.x user |
 | **Also** | llm-compressor ×2, AI Village ×2, conda/rattler, ossf/osv-schema, openkruise/agents, openyurtio/raven |
 
