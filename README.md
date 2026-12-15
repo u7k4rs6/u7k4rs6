@@ -4,7 +4,7 @@
 
 <p align="center">
 CS at <b>BITS Pilani</b>. I work on AI infrastructure and spend most of my time trying to break it.<br/>
-<b>134 PRs merged upstream</b>, 72 of them AI work, across 18 organisations including Microsoft, PyTorch, NVIDIA, Hugging Face, CNCF, Rust, Apache and RISC-V.
+<b>134 PRs merged upstream</b>, 72 of them AI work, across 17 organisations including Microsoft, PyTorch, NVIDIA, Hugging Face, CNCF, Rust, Apache and RISC-V.
 </p>
 
 ---
@@ -25,7 +25,7 @@ CS at <b>BITS Pilani</b>. I work on AI infrastructure and spend most of my time 
 | **[RISC-V](https://github.com/riscv-software-src/riscv-tests/pulls?q=is%3Amerged+author%3Au7k4rs6)** · riscv-tests, Spike | **7** · tests for Zfa, Zcb and the Zkn crypto instructions, Spike disassembler fixes |
 | **[rust-lang/libc](https://github.com/rust-lang/libc/pull/5816)** | **1** · a wrong struct size that hid signal flags from NuttX |
 | **[Apache NuttX](https://github.com/apache/nuttx-apps/pull/4300)** | **2** · a Rust libc ABI test that found 41 mismatches on master, and the simulator config that runs it |
-| **[Sigstore](https://github.com/sigstore/model-transparency/pulls?q=is%3Amerged+author%3Au7k4rs6)** · ML model signing | **4** · three cases where signed models failed to verify or match, a broken certificate test |
+| **[Sigstore](https://github.com/sigstore/model-transparency/pulls?q=is%3Amerged+author%3Au7k4rs6)** · OpenSSF, ML model signing | **4** · three cases where signed models failed to verify or match, a broken certificate test |
 | **[jaeger-ui](https://github.com/jaegertracing/jaeger-ui/pulls?q=is%3Amerged+author%3Au7k4rs6)** · CNCF | **4** · GenAI span classification, media rendering, RFC wire-format corrections |
 | **[pwndbg](https://github.com/pwndbg/pwndbg/pulls?q=is%3Amerged+author%3Au7k4rs6)** · GDB exploit-dev frontend | **5** · a pointer-scan crash, its help text, negative-value searches |
 | **[OpenEnv](https://github.com/openenv/OpenEnv/pulls?q=is%3Amerged+author%3Au7k4rs6)** · was Hugging Face | **2** · SSRF-safe URL parsing, Space subdomain resolution |
