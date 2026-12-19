@@ -4,14 +4,14 @@
 
 <p align="center">
 CS at <b>BITS Pilani</b>. I work on AI infrastructure and compilers, mostly on bugs that return a wrong answer instead of an error.<br/>
-<b>134 PRs merged upstream</b>, 72 of them AI work, across 16 organisations including Microsoft, PyTorch, NVIDIA, Hugging Face, CNCF, Rust, Apache and RISC-V.
+<b>136 PRs merged upstream</b>, 73 of them AI work, across 16 organisations including Microsoft, PyTorch, NVIDIA, Hugging Face, CNCF, Rust, Apache and RISC-V.
 </p>
 
 ---
 
 - **I unblocked libcore type checking in the GCC Rust frontend.** Type checking blew up exponentially on nested structs the moment a single auto trait existed, so libcore never finished ([gccrs#4971](https://github.com/Rust-GCC/gccrs/issues/4971)). I filed it, found the probe was re-adding every auto trait at every level of the field walk, and the fix is 73 lines ([gccrs#4972](https://github.com/Rust-GCC/gccrs/pull/4972)). `core` now gets past `num/f32.rs`.
 - **27 of my patches are in GCC master**, copied into GCC's own source tree with my name on them, so they ship in the compiler itself.
-- **67 of those 134 fix bugs I found and reported myself**, not tickets off a board. One was in my own merged code.
+- **68 of those 136 fix bugs I found and reported myself**, not tickets off a board. One was in my own merged code.
 - **I found nondeterminism in vLLM's deterministic mode** ([vllm#51187](https://github.com/vllm-project/vllm/issues/51187)): repeats match only if every token is reduced at the same RMSNorm block width.
 - **Sole author of a COLM 2026 workshop paper.** [When Self-Consistency Backfires](https://arxiv.org/abs/2608.11403): majority voting *lowers* accuracy on 56–66% of GPQA Diamond problems.
 
@@ -19,8 +19,8 @@ CS at <b>BITS Pilani</b>. I work on AI infrastructure and compilers, mostly on b
 
 | Project | Merged |
 | :-- | :-- |
-| **[microsoft/PyRIT](https://github.com/microsoft/PyRIT/pulls?q=is%3Amerged+author%3Au7k4rs6)** | **51** · the CodeAttack converter, plus fixes to TAP/PAIR, scale scorers and dataset loaders |
-| **[gccrs](https://github.com/Rust-GCC/gccrs/pulls?q=is%3Amerged+author%3Au7k4rs6)** · GCC Rust frontend | **37** · match arm guards, saturating float casts, an exponential trait-probe fix that unblocked libcore type checking, 27 patches now in GCC master |
+| **[microsoft/PyRIT](https://github.com/microsoft/PyRIT/pulls?q=is%3Amerged+author%3Au7k4rs6)** | **52** · the CodeAttack converter, plus fixes to TAP/PAIR, scale scorers and dataset loaders |
+| **[gccrs](https://github.com/Rust-GCC/gccrs/pulls?q=is%3Amerged+author%3Au7k4rs6)** · GCC Rust frontend | **38** · match arm guards, saturating float casts, an exponential trait-probe fix that unblocked libcore type checking, 27 patches now in GCC master |
 | **[PyTorch](https://github.com/pytorch/torchtitan/pulls?q=is%3Amerged+author%3Au7k4rs6)** · executorch, torchtitan, [tritonbench](https://github.com/meta-pytorch/tritonbench/pulls?q=is%3Amerged+author%3Au7k4rs6) | **12** · Inspector crashes on non-finite output, wandb tag splitting, scheduler range checks, benchmark runs failing unless started one exact way |
 | **[RISC-V](https://github.com/riscv-software-src/riscv-tests/pulls?q=is%3Amerged+author%3Au7k4rs6)** · riscv-tests, Spike | **7** · tests for Zfa, Zcb and the Zkn crypto instructions, Spike disassembler fixes |
 | **[rust-lang/libc](https://github.com/rust-lang/libc/pull/5816)** | **1** · a wrong struct size that hid signal flags from NuttX |
